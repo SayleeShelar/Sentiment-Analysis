@@ -1,0 +1,51 @@
+product,review,cleaned_review,Sentiment
+Hair Oil,This hair oil makes my hair soft and shiny,hair oil makes hair soft shiny,Positive
+Hair Oil,"Terrible product, my hair is falling even more",terrible product hair falling even,Negative
+Hair Oil,Hair feels nourished and silky after use,hair feels nourished silky use,Neutral
+Hair Oil,"Not happy, caused itching on scalp",happy caused itching scalp,Positive
+Hair Oil,Best hair oil I have used so far,best hair oil used far,Positive
+Face Wash,"Cleans my face well, very refreshing",cleans face well refreshing,Positive
+Face Wash,"Caused redness on my skin, not recommended",caused redness skin recommended,Neutral
+Face Wash,Leaves skin smooth and fresh,leaves skin smooth fresh,Positive
+Face Wash,"Too harsh, made my skin dry",harsh made skin dry,Negative
+Face Wash,Gentle and effective face wash,gentle effective face wash,Positive
+Tea,"Love this tea, taste is amazing",love tea taste amazing,Positive
+Tea,Tea is bitter and leaves bad aftertaste,tea bitter leaves bad aftertaste,Negative
+Tea,"Aromatic and soothing, very good",aromatic soothing good,Positive
+Tea,"Not up to the mark, lacks flavor",mark lacks flavor,Neutral
+Tea,Best tea I have ever had,best tea ever,Positive
+Soap,Soap smells good and cleans properly,soap smells good cleans properly,Positive
+Soap,Soap made my skin dry and itchy,soap made skin dry itchy,Negative
+Soap,Leaves skin soft and fragrant,leaves skin soft fragrant,Positive
+Soap,"Harsh soap, avoid if you have sensitive skin",harsh soap avoid sensitive skin,Negative
+Soap,"Nice soap, good value for money",nice soap good value money,Positive
+Shampoo,Shampoo makes hair smooth and manageable,shampoo makes hair smooth manageable,Positive
+Shampoo,"Made my scalp oily, not satisfied",made scalp oily satisfied,Positive
+Shampoo,Pleasant fragrance and lathers well,pleasant fragrance lathers well,Positive
+Shampoo,Hair fall increased after using,hair fall increased using,Neutral
+Shampoo,"Good product, will buy again",good product buy,Positive
+Hand Cream,Keeps my hands soft and moisturized,keeps hands soft moisturized,Positive
+Hand Cream,"Too greasy and sticky, dislike it",greasy sticky dislike,Neutral
+Hand Cream,Nice texture and smell,nice texture smell,Positive
+Hand Cream,Didn't see any improvement on dryness,didnt see improvement dryness,Neutral
+Hand Cream,Best hand cream for winter,best hand cream winter,Positive
+Lip Balm,"Keeps lips soft, lovely flavor",keeps lips soft lovely flavor,Positive
+Lip Balm,"Did not work, lips remained dry",work lips remained dry,Negative
+Lip Balm,Good hydration and subtle shine,good hydration subtle shine,Positive
+Lip Balm,"Sticky texture, not comfortable",sticky texture comfortable,Positive
+Lip Balm,Effective and smooth lip balm,effective smooth lip balm,Positive
+Perfume,"Lovely fragrance, lasts long",lovely fragrance lasts long,Positive
+Perfume,"Smells artificial, disappointed",smells artificial disappointed,Negative
+Perfume,"Fresh scent, not too strong",fresh scent strong,Positive
+Perfume,Fragrance fades too quickly,fragrance fades quickly,Positive
+Perfume,"Amazing perfume, will repurchase",amazing perfume repurchase,Positive
+Face Mask,Skin feels soft and rejuvenated,skin feels soft rejuvenated,Positive
+Face Mask,"Mask caused breakouts, avoid",mask caused breakouts avoid,Neutral
+Face Mask,Hydrating and gentle on skin,hydrating gentle skin,Positive
+Face Mask,"Not effective, did not see results",effective see results,Positive
+Face Mask,"Good mask, relaxing to use",good mask relaxing use,Positive
+Body Lotion,Lotion absorbs quickly and moisturizes well,lotion absorbs quickly moisturizes well,Positive
+Body Lotion,Sticky and unpleasant smell,sticky unpleasant smell,Negative
+Body Lotion,Skin feels smooth and soft,skin feels smooth soft,Positive
+Body Lotion,"Too oily, uncomfortable",oily uncomfortable,Negative
+Body Lotion,"Nice lotion, keeps skin hydrated",nice lotion keeps skin hydrated,Positive
